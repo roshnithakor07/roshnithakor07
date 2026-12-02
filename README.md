@@ -14,9 +14,11 @@
 
 </div>
 
-<img src="assets/terminal.svg" alt="Terminal: whoami --json returns Roshni Thakor, Full Stack Developer, 3.9 years in production, open to backend and full stack roles" width="100%" />
+<img src="assets/terminal.svg" alt="Terminal: whoami --json returns Roshni Thakor, Full Stack Developer, 3 years 9 months in production, open to backend and full stack roles, can join immediately" width="100%" />
 
 > This profile works like my [portfolio](https://roshnithakor07.github.io): one request, traced through the systems I've built. Each section below is an endpoint.
+>
+> **Open to:** Backend, Node.js, NestJS, Full Stack and MERN Stack Developer · Software Engineer / Developer roles · Ahmedabad or remote · can join immediately · [roshni.thakor.dev@gmail.com](mailto:roshni.thakor.dev@gmail.com)
 
 ---
 
